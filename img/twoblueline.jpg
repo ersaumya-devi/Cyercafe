@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)https://www.onlinecybercafe.com/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <title>Online Cyber Cafe</title>
+        <link rel="icon" type="image/x-icon" href="https://www.onlinecybercafe.com/images/favicon.ico">
+        
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+         <link rel="stylesheet" href="./twoblueline_files/bootstrap.min.css">
+        <script src="./twoblueline_files/f.txt"></script><script src="./twoblueline_files/jquery.min.js.download"></script>
+        <script src="./twoblueline_files/bootstrap.min.js.download"></script>
+        
+        <link rel="stylesheet" href="./twoblueline_files/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+        <link rel="preconnect" href="https://fonts.gstatic.com/">
+        <link href="./twoblueline_files/css2" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.gstatic.com/">
+        <link href="./twoblueline_files/css2(1)" rel="stylesheet">
+        
+        <link rel="stylesheet" href="./twoblueline_files/style.css" type="text/css">
+        <style>
+           @media only screen and (max-width: 600px) {
+    .c-info{
+        display: none;
+        visibility: hidden;
+        
+    }
+    .div-border{
+        display: none;
+    }
+/*    .logo-strip {
+        margin-top: -22px;
+    }*/
+    .social-icon li a{
+       display: none;
+        visibility: hidden;
+    }
+    .top-strip{
+    background-color: #0683d4!important;
+    height: 40px;
+    padding:10px 0 10px 0;
+    color: white;
+}
+        </style>
+    <meta http-equiv="origin-trial" content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="A9nrunKdU5m96PSN1XsSGr3qOP0lvPFUB2AiAylCDlN5DTl17uDFkpQuHj1AFtgWLxpLaiBZuhrtb2WOu7ofHwEAAACKeyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A93bovR+QVXNx2/38qDbmeYYf1wdte9EO37K9eMq3r+541qo0byhYU899BhPB7Cv9QqD7wIbR1B6OAc9kEfYCA4AAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A1S5fojrAunSDrFbD8OfGmFHdRFZymSM/1ss3G+NEttCLfHkXvlcF6LGLH8Mo5PakLO1sCASXU1/gQf6XGuTBgwAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXRhZ3NlcnZpY2VzLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"></head>
+    <body>
+        <header>
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-sm-12 top-strip">
+                        <div class="">
+                            <div class="col-lg-6 col-md-6 col-sm-12">
+                                <span style=" font-weight: bolder;">  </span> <span style="font-weight: bold; color: red;">
+</span>
+                            </div>
+                            <div class="col-lg-6 col-md-6 col-sm-12">
+                                <ul class="social-icon">
+<!--                                    <li><a href="#"><span style=" font-weight: bolder;">Contact :</span> +91 7017152386</a></li>-->
+                                    <li><a href="https://www.onlinecybercafe.com/#"></a></li>
+                                    <li><a href="https://www.facebook.com/OCCVED" target="_blank"><i class="fa fa-facebook-square" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://twitter.com/occved" target="_blank"><i class="fa fa-twitter-square" aria-hidden="true"></i> </a></li>
+                                    <li><a href="https://www.instagram.com/occved/" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                                    <li><a href="https://www.onlinecybercafe.com/" target="_blank"><i class="fa fa-youtube-square" aria-hidden="true"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-12 logo-strip">
+                        <div class="col-sm-4 col-lg-4 col-md-4">
+                            <img src="./twoblueline_files/cyber logo2.png" class="img img-responsive" style="width:90px; margin-top: 10px;">
+                        </div>
+                        <div class="col-sm-4 col-lg-3 col-md-3 logo-side">
+                            <div class="row">
+                                <div class="col-sm-3 div-border"><i class="fa fa-envelope c-info" aria-hidden="true"></i></div>
+                                <div class="col-sm-9"><h5 class="c-info" style="color: grey;">Email Us :</h5>
+                                    <p class="c-info" style="font-size:13px; font-weight: bolder;">ved@onlinecybercafe.com</p></div>
+                            </div>
+                        </div>
+                        <div class="col-sm-2 col-lg-2 col-md-2 logo-side">
+                            <div class="row">
+                                <div class="col-sm-3 div-border">
+                                    <i class="fa fa-phone-square c-info" aria-hidden="true"></i></div>
+                                <div class="col-sm-9">
+                                    <h5 class="c-info" style="color: grey;">Contact No.</h5>
+                                    <p class="c-info" style="font-size:13px; font-weight: bolder;">+91 7017152386</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-3 col-lg-3 col-md-3 logo-side">
+                            <div class="row">
+                                <div class="col-sm-3 div-border"><i class="fa fa-clock-o c-info" aria-hidden="true"></i></div>
+                                <div class="col-sm-9"><h5 class="c-info" style="color: grey;">Timing</h5>
+                                    <p class="c-info" style="font-size:13px; font-weight: bolder;">10:00 AM - 07:00 PM</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+
+
+                    <nav class="navbar navbar-inverse">
+                        <div class="container-fluid">
+                            <div class="navbar-header">
+                                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>                        
+                                </button>
+
+                            </div>
+                            <div style="" class="collapse navbar-collapse" id="myNavbar">
+                                <ul class="nav navbar-nav">
+                                    <li class=""><a href="https://www.onlinecybercafe.com/index.php"><i class="fa fa-home" aria-hidden="true" style="margin-right:10px; color: white;"></i>HOME</a></li>
+                                    <li class=""><a href="https://www.onlinecybercafe.com/about.php">ABOUT US</a></li>
+                                    <li class="dropdown">
+                                        <a class="dropdown-toggle" data-toggle="dropdown" href="https://www.onlinecybercafe.com/#">DOWNLOAD / UPLOAD ZONE<span class="caret"></span></a>
+                                        <ul class="dropdown-menu">
+                                            <li><a href="https://www.onlinecybercafe.com/upload-file.php">UPLOAD YOUR WORK</a></li>
+                                            <li><a href="https://www.onlinecybercafe.com/download-your-file.php">DOWNLOAD YOUR WORK</a></li>
+                                            
+                                        </ul>
+                                    </li>
+                                    <li><a href="https://www.onlinecybercafe.com/job-show.php">LATEST JOBS</a></li>
+                                    <li class="dropdown">
+                                        <a class="dropdown-toggle" data-toggle="dropdown" href="https://www.onlinecybercafe.com/#">SERVICES<span class="caret"></span></a>
+                                        <ul class="dropdown-menu">
+                                            <li><a href="https://www.onlinecybercafe.com/test.php">COMPRESS YOUR FILES</a></li>
+                                            <li><a href="https://www.onlinecybercafe.com/Convert-Image.php">Convert Image</a></li>
+                                            <!--<li><a href="#">DOWNLOAD YOUR FILES</a></li>-->
+                                            
+                                        </ul>
+                                    </li>
+                                    <li><a href="https://www.onlinecybercafe.com/contact.php">CONTACT US</a></li>
+                                    
+                                </ul>
+
+                            </div>
+                        </div>
+                    </nav>                                                   
+<script async="" src="./twoblueline_files/f(1).txt" crossorigin="anonymous" data-checked-head="true"></script>
+                </div>
+                <div>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./twoblueline_files/css2(2)" rel="stylesheet">
+
+<script async="" src="./twoblueline_files/f(1).txt" crossorigin="anonymous"></script>
+
+<style>
+.whatsapp_float{
+    position:fixed;
+    bottom:70px;
+    right:0px;
+}       
+</style>
+
+
+    <div class="row">
+        <div id="vny" class="carousel slide" data-ride="carousel">
+            <ul class="carousel-indicators">
+                <li class="" data-target="#vny" data-slide-to="0"></li>
+                <li data-target="#vny" data-slide-to="1" class="active"></li>
+                <li data-target="#vny" data-slide-to="2" class=""></li>
+                <li data-target="#vny" data-slide-to="3"></li>
+            </ul>
+            <div class="carousel-inner">
+                <div class="item">
+                    <img src="./twoblueline_files/banner1.jpg">
+                </div>
+                <div class="item active">
+                    <img src="./twoblueline_files/banner2.jpg">
+                </div>
+                <div class="item">
+                    <img src="./twoblueline_files/banner3.jpg">
+                </div>
+                <!--                    <div class="item">
+                                        <img src="images/pics-4.jpg">
+                                    </div>-->
+            </div>
+            <a class="left carousel-control" href="https://www.onlinecybercafe.com/#vny" data-slide="prev">
+                <span class="glyphicon glyphicon-arrow-left"></span>
+            </a>
+            <a class="right carousel-control" href="https://www.onlinecybercafe.com/#vny" data-slide="next">
+                <span class="glyphicon glyphicon-film"></span>
+            </a>
+        </div>
+
+    </div>
+     <div class="container">
+        <div class="row">
+            <div class="col-lg-12" style="padding: 50px;">
+    <a href="https://onlinecybercafe.com/job-show.php"><marquee behavior="alternate" style="font-size: 20px; color:green; font-weight: bold;">For every queries Please Contact:7017152386</marquee></a>
+   
+            </div>
+        </div>
+     </div>
+
+    <!--             ==================   slider end    =================-->
+
+    <script type="text/javascript" language="javascript" src="./twoblueline_files/assoc.js.download"></script>
+    <div class="container">
+        
+        
+        
+        
+        
+        <div class="row">
+            <div class="col-lg-12">
+                <h2 class="namskar">नमस्कार मित्रों!</h2>
+                <hr style="width: 150px;  height: 2px; background:#357ebd; ">
+                <hr style="width: 150px; margin-top: -16px; height: 2px; background:#357ebd; ">
+                <p class="namskar-text">ऑनलाइन फार्म आवेदन केन्द्र (साइवर कैफे) आपके घर से काफी दूर है या आपको आने जाने में परेशानी हो रही है या कोई योग्य साइवर कैफे वाला 
+                    आपके आस पास नहीं है या अगर आप अपनी जिंदगी में बहुत व्यस्त हैं तो आप निश्चित हो जाइए।</p> 
+            </div>
+        </div>
+    </div>
+
+  
+        <div class="row" style="margin-top: 150px; background-image:url(&#39;images/back-1.jpg&#39;); background-attachment: fixed; padding: 50px; background-size: 100% 100%">
+            <div class="col-sm-6 ">
+
+                <img src="./twoblueline_files/save-time.jpg" class="img-responsive img-thumbnail" alt="">
+            </div>
+
+            <div class="col-sm-6 ">
+                <h2 class="namskar" style="color: white;">समय बचायें और घर पर रहें</h2>
+                <hr style="width: 150px;  height: 6px; background:#357ebd; ">
+                
+                <p class="namskar-text" style="color: white;">अब आप घर बैठे अपना महत्वपूर्ण समय बचाकर, भीड़-भाड़ से मुक्त हो कर, किसी भी प्रकार की सरकारी या प्राइवेट जॉब आवेदन की सुविधा के 
+लिए हम से सम्पर्क करें। आप बेफिक्र हो कर 100 प्रतिशत यकीन के साथ हम से संपर्क कर सकते हैं।
+</p> 
+            </div>
+        </div>
+    
+    
+    
+        <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <h2 class="namskar">हमारे द्वारा दी जाने वाली सेवाएं</h2>
+                <hr style="width: 150px;  height: 2px; background:#357ebd; ">
+                <hr style="width: 150px; margin-top: -16px; height: 2px; background:#357ebd; ">
+            </div>
+            <div class="row" style="padding: 10px; text-align: center;">
+                <div class="col-lg-4">
+                    <div class="serv" style="padding: 20px; border-radius: 10px; margin-bottom: 10px;">
+                        <img src="./twoblueline_files/apply-now.jpg" class="img-responsive img-thumbnail" alt="">
+                        <h3>सभी प्रकार की सरकारी जॉब के लिए आवेदन करें,EXAM पेपर टाइप करवाये, घर बैठे हिन्दी में लेटर टाइप करवाये। सभी प्रकार के हिन्दी जॉब वर्क के लिए सम्पर्क करें। </h3>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="serv" style="padding: 20px; border-radius: 10px; margin-bottom: 10px;">
+                    <img src="./twoblueline_files/admit-card.jpg" class="img-responsive img-thumbnail" alt="">
+                    <h3>एडमिट कार्ड, रिजल्ट घर बैठे अपने मोबाइल पर प्राप्त करें।</h3>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="serv" style="padding: 20px; border-radius: 10px; margin-bottom: 10px;">
+                    <img src="./twoblueline_files/information.jpg" class="img-responsive img-thumbnail" alt="">
+                    <h3>सभी प्रकार की सरकारी जॉब और ऑनलाइन फार्म की जानकारी प्राप्त करें।</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="row" style="padding: 10px; text-align: center;">
+                <div class="col-lg-4">
+                    <div class="serv" style="padding: 20px; border-radius: 10px; margin-bottom: 10px;">
+                    <img src="./twoblueline_files/scolaership.jpg" class="img-responsive img-thumbnail" alt="">
+                    <h3>किसी भी स्कॉलरशिप फॉर्म आदि के लिए संपर्क करें।</h3>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="serv" style="padding: 20px; border-radius: 10px; margin-bottom: 10px;">
+                    <img src="./twoblueline_files/typing.jpg" class="img-responsive img-thumbnail" alt="">
+                    <h3>घर बैठे वायोडेटा⁄सीवी⁄रिजूमे बनवाये। और टाइप हुयी फाइल पीडीएफ या डॉक्स में अपने नम्बर या ईमेल पर प्राप्त करें।</h3>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="serv" style="padding: 20px; border-radius: 10px; margin-bottom: 10px;">
+                    <img src="./twoblueline_files/download.jpg" class="img-responsive img-thumbnail" alt="">
+                    <h3>इन्टरनेट कैफे सम्बन्धी जानकारी के लिए सम्पर्क करें-</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="row" style="margin-top: 80px; margin-bottom: 50px;">
+            <div class="col-lg-6">
+                <h2 class="" style="text-align: center;">How To Send Document</h2>
+               
+                <hr style="width: 150px;  height: 2px; background:#357ebd; ">
+                <hr style="width: 150px; margin-top: -16px; height: 2px; background:#357ebd; ">
+                <center><a href="https://www.onlinecybercafe.com/upload-file.php"> <button type="button" class="btn btn-danger btn-lg" style="margin-bottom: 30px;">SEND DOCUMENT </button></a></center>
+                
+            </div>  
+            <div class="col-lg-6">
+                <h2 class="" style="text-align: center;">How To Download typed File</h2>
+                <hr style="width: 150px;  height: 2px; background:#357ebd;">
+                <hr style="width: 150px; margin-top: -16px; height: 2px; background:#357ebd; ">
+                <center> <a href="https://www.onlinecybercafe.com/download-your-file.php"><button type="button" class="btn btn-danger btn-lg" style="margin-bottom: 30px;">DOWNLOAD YOUR WORK</button></a></center>
+                
+            </div>
+        </div>  
+    </div>
+    
+    <div class="row" style="margin-top: 50px; background-color:#ededed; padding: 50px;">
+        <div class="col-sm-6 ">
+           <h2 class="" style="">ऑनलाइन फार्म के लिए अपने डॉक्यूमेंट्स भेजें</h2>
+                <hr style="width: 150px;  height: 6px; background:#357ebd; float: left; display: inline-block;">
+                <br><br><br>
+                <p class="" style="font-weight: bolder;">सभी प्रकार के ऑनलाइन फार्म भरवाने के लिए जो जरूरी डॉक्युमेंट्स है वो आप हमें अपने मोबाइल से फोटो क्लिक करके भेज सकते है<br><br> नोट- <br>
+आपके द्वारा भेजे गए डॉक्यूमेंटस बिलकुल साफ व पढ़ने योग्य होने चाहिए।
+</p> 
+
+ <br><br>
+ <p class="" style="">किसी भी प्रकार के ऑनलाइन फॉर्म को आपके द्वारा वेरिफाई करवाने के बाद ही फाइनल सबमिट किया जायेगा।
+     अपने Document भेजने के लिए आप राइट साइड में दिये गये<b> WhatsApp</b> चैट का प्रयोग कर सकते हैं या ईमेल द्वारा भेज सकते है।
+ईमेल है - <b>OCCVED@GMAIL.COM, VED@ONLINECYBERCAFE.COM</b></p>
+ 
+        </div>
+        
+        <div class="col-sm-6 ">
+            <img src="./twoblueline_files/datentransfer.jpg" class="img-responsive img-thumbnail" alt="" style="width:600px;">
+        </div>
+    </div> 
+    
+   
+        </div>
+    </div>
+
+
+
+<div class="whatsapp_float">
+    <a href="https://wa.me/+917017152386" target="_blank"><img src="./twoblueline_files/whatsapp.png"> <width="10px" class="whatsapp_float_btn"></width="10px"></a>
+    
+</div>
+
+
+
+
+
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+
+    
+        
+        <title></title>
+        <!--  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">-->
+        <!--<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>-->
+        <!--<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>-->
+        <link rel="stylesheet" href="./twoblueline_files/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+        <link rel="preconnect" href="https://fonts.gstatic.com/">
+        <link href="./twoblueline_files/css2" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.gstatic.com/">
+        <link href="./twoblueline_files/css2(1)" rel="stylesheet">
+        <link rel="stylesheet" href="./twoblueline_files/style.css" type="text/css">
+        <style>
+            .site-footer
+{
+  background-color:#021955;
+  padding:45px 0 20px;
+  font-size:15px;
+  line-height:24px;
+  color:#737373;
+}
+.site-footer hr
+{
+  border-top-color:#bbb;
+  opacity:0.5
+}
+.site-footer hr.small
+{
+  margin:20px 0
+}
+.site-footer h6
+{
+  color:#fff;
+  font-size:16px;
+  text-transform:uppercase;
+  margin-top:5px;
+  letter-spacing:2px
+}
+.site-footer a
+{
+  color:#737373;
+}
+.site-footer a:hover
+{
+  color:#3366cc;
+  text-decoration:none;
+}
+.footer-links
+{
+  padding-left:0;
+  list-style:none
+}
+.footer-links li
+{
+  display:block
+}
+.footer-links a
+{
+  color:#737373
+}
+.footer-links a:active,.footer-links a:focus,.footer-links a:hover
+{
+  color:#3366cc;
+  text-decoration:none;
+}
+.footer-links.inline li
+{
+  display:inline-block
+}
+.site-footer .social-icons
+{
+  text-align:right
+}
+.site-footer .social-icons a
+{
+  width:40px;
+  height:40px;
+  line-height:40px;
+  margin-left:6px;
+  margin-right:0;
+  border-radius:100%;
+  background-color:#031a33;
+}
+.copyright-text
+{
+  margin:0
+}
+@media (max-width:991px)
+{
+  .site-footer [class^=col-]
+  {
+    margin-bottom:30px
+  }
+}
+@media (max-width:767px)
+{
+  .site-footer
+  {
+    padding-bottom:0
+  }
+  .site-footer .copyright-text,.site-footer .social-icons
+  {
+    text-align:center
+  }
+}
+.social-icons
+{
+  padding-left:0;
+  margin-bottom:0;
+  list-style:none
+}
+.social-icons li
+{
+  display:inline-block;
+  margin-bottom:4px
+}
+.social-icons li.title
+{
+  margin-right:15px;
+  text-transform:uppercase;
+  color:#96a2b2;
+  font-weight:700;
+  font-size:13px
+}
+.social-icons a{
+  background-color:#eceeef;
+  color:#818a91;
+  font-size:16px;
+  display:inline-block;
+  line-height:44px;
+  width:44px;
+  height:44px;
+  text-align:center;
+  margin-right:8px;
+  border-radius:100%;
+  -webkit-transition:all .2s linear;
+  -o-transition:all .2s linear;
+  transition:all .2s linear
+}
+.social-icons a:active,.social-icons a:focus,.social-icons a:hover
+{
+  color:#fff;
+  background-color:#29aafe
+}
+.social-icons.size-sm a
+{
+  line-height:34px;
+  height:34px;
+  width:34px;
+  font-size:14px
+}
+.social-icons a.facebook:hover
+{
+  background-color:#3b5998
+}
+.social-icons a.twitter:hover
+{
+  background-color:#00aced
+}
+.social-icons a.linkedin:hover
+{
+  background-color:#007bb6
+}
+.social-icons a.dribbble:hover
+{
+  background-color:#ea4c89
+}
+@media (max-width:767px)
+{
+  .social-icons li.title
+  {
+    display:block;
+    margin-right:0;
+    font-weight:600
+  }
+}
+        </style>
+    
+    
+        
+<!-- Footer -->
+<footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12 col-md-6">
+            <h6>About</h6>
+            <p class="text-justify" style="color:#7cadad;">पिछले एक दर्जन सालों के अपने इण्टरनेट कैफे के संचालन के बाद इस वेवसाइट का निर्माण किया गया है जिसके द्वारा आप घर बैठे हिन्दी टाइपिंग करवा सकते है। साथ ही सरकारी नौकरी या अन्य आनलाइन फार्म आप घर बैठे भरवा सकते है </p>
+          </div>
+
+          <div class="col-xs-6 col-md-3">
+            <h6>Categories</h6>
+            <ul class="footer-links" style="color:#7cadad;">
+              <li><a href="https://www.onlinecybercafe.com/upload-file.php">Upload File To Type</a></li>
+              <li><a href="https://www.onlinecybercafe.com/download-your-file.php">Download Your File</a></li>
+              <li><a href="https://www.onlinecybercafe.com/test.php">Compress Image</a></li>
+              <li><a href="https://www.onlinecybercafe.com/job-show.php">Latest Jobs</a></li>
+              <li><a href="https://www.onlinecybercafe.com/job-show.php">Admit Cards</a></li>
+              <li><a href="https://www.onlinecybercafe.com/job-show.php">Results</a></li>
+            </ul>
+          </div>
+
+          <div class="col-xs-6 col-md-3">
+            <h6>Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="https://www.onlinecybercafe.com/index.php">Home</a></li>
+              <li><a href="https://www.onlinecybercafe.com/about.php">About Us</a></li>
+              <li><a href="https://www.onlinecybercafe.com/support.php">Support</a></li>
+              <li><a href="https://www.onlinecybercafe.com/privacy-policy.php">Privacy Policy</a></li>
+             <li><a href="https://www.onlinecybercafe.com/disclaimer.php">Disclaimer</a></li>
+             <li><a href="https://www.onlinecybercafe.com/contact.php">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 col-sm-4 col-xs-12">
+            <p class="copyright-text">Copyright © 2023 All Rights Reserved by 
+         <a href="https://www.onlinecybercafe.com/#">Online Cyber Cafe</a>.
+            </p>
+          </div>
+            
+            <div class="col-md-3 col-sm-4 col-xs-12">
+            <p class="copyright-text"> Designed By :- 
+                <a href="http://usswebsolutions.com/" target="_blank">USS Web Solution</a>.
+            </p>
+          </div>
+
+          <div class="col-md-3 col-sm-4 col-xs-12">
+            <ul class="social-icons">
+              <li><a class="facebook" href="https://www.facebook.com/OCCVED" target="_blank"><i class="fa fa-facebook"></i></a></li>
+              <li><a class="twitter" href="https://twitter.com/occved" target="_blank"><i class="fa fa-twitter"></i></a></li>
+              <li><a href="https://www.instagram.com/occved/" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+              <li><a href="https://www.onlinecybercafe.com/" target="_blank"><i class="fa fa-youtube-square" aria-hidden="true"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+</footer>
+    
+    <script async="" src="./twoblueline_files/f(1).txt" crossorigin="anonymous"></script>
+
+  
+
+
+</header><ins class="adsbygoogle adsbygoogle-noablate" data-ad-hi="true" data-adsbygoogle-status="done" style="display: none !important;" data-ad-status="unfilled"><div id="aswift_0_host" style="border: none; height: 0px; width: 0px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block;"><iframe id="aswift_0" name="aswift_0" style="left:0;position:absolute;top:0;border:0;width:undefinedpx;height:undefinedpx;min-height:auto;max-height:none;min-width:auto;max-width:none;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="./twoblueline_files/ads.html" data-google-container-id="a!1" tabindex="0" title="Advertisement" aria-label="Advertisement" data-load-complete="true"></iframe></div></ins><iframe src="./twoblueline_files/aframe.html" width="0" height="0" style="display: none;"></iframe></body><iframe id="google_esf" name="google_esf" src="./twoblueline_files/zrt_lookup_fy2021.html" style="display: none;"></iframe></html>
